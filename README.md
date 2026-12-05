@@ -30,23 +30,7 @@
 
 ---
 
-## 📑 Table of Contents
 
-- [Live Demo](#-live-demo)
-- [Overview](#-overview)
-- [Features](#-features)
-- [How It Works](#-how-it-works)
-- [Tech Stack](#️-tech-stack)
-- [Project Structure](#️-project-structure)
-- [Getting Started](#️-getting-started)
-- [Deployment on Render](#️-deployment-on-render)
-- [Configuration](#️-configuration)
-- [Roadmap](#-roadmap)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Author](#-author)
-
----
 
 ## 🌐 Live Demo
 
