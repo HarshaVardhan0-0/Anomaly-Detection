@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <table>
 <tr>
@@ -24,7 +24,7 @@
 
 <br>
 
-**[🚀 Live Demo](https://network-anomaly-detection-using-ml-1.onrender.com/)** · **[📂 View Source](https://github.com/YAKSHITH684/Network-Anomaly-Detection-Using-ML)** · **[🐞 Report a Bug](https://github.com/YAKSHITH684/Network-Anomaly-Detection-Using-ML/issues)**
+**[🚀 Live Demo](https://network-anomaly-detection-using-ml-1.onrender.com/)** · **[📂 View Source](https://github.com/HarshaVardhan0-0/Anomaly-Detection)** · **[🐞 Report a Bug](https://github.com/HarshaVardhan0-0/Anomaly-Detection/issues)**
 
 </div>
 
@@ -50,17 +50,19 @@
 
 ## 🌐 Live Demo
 
-🚀 **Live Application:** [network-anomaly-detection-using-ml-1.onrender.com](https://network-anomaly-detection-using-ml-1.onrender.com/)
+🚀 **Live Application:** [NetSentinel](https://network-anomaly-detection-using-ml-1.onrender.com/)
 
-📂 **GitHub Repository:** [github.com/YAKSHITH684/Network-Anomaly-Detection-Using-ML](https://github.com/YAKSHITH684/Network-Anomaly-Detection-Using-ML)
+📂 **GitHub Repository:** [HarshaVardhan0-0/Anomaly-Detection](https://github.com/HarshaVardhan0-0/Anomaly-Detection)
 
 ---
 
 ## 📌 Overview
 
-Network intrusions and abnormal traffic are hard to spot by hand. **NetSentinel** shows how machine learning can support network security analysis: you upload a dataset, the platform preprocesses it, trains and compares multiple classifiers, and lets you run predictions, all from a dark, SOC-themed web dashboard.
+Network intrusions and abnormal traffic are hard to spot by hand. **NetSentinel** demonstrates how machine learning can support network security analysis: users upload a dataset, the platform preprocesses it, trains and compares multiple classifiers, and performs predictions through a dark, SOC-themed web dashboard.
 
-It combines a **Flask API** that runs the full ML pipeline with an **interactive frontend** (circuit-grid backdrop, radar sweep, and a live pipeline-rail visualization), and serves as a foundation for future cybersecurity applications.
+It combines a **Flask API** that runs the full ML pipeline with an **interactive frontend** featuring a circuit-grid backdrop, radar sweep, and live pipeline-rail visualization.
+
+The project serves as a foundation for future cybersecurity and intelligent threat-detection applications.
 
 ---
 
@@ -68,13 +70,13 @@ It combines a **Flask API** that runs the full ML pipeline with an **interactive
 
 | Feature | Description |
 |---|---|
-| 📤 **Dataset Upload** | Bring your own network traffic dataset through the dashboard |
+| 📤 **Dataset Upload** | Upload custom network traffic datasets through the dashboard |
 | 🧹 **Automated Preprocessing** | Data cleaning and preparation handled by the backend pipeline |
-| 🤖 **Six-Model Training** | Train six ML classifiers on the same data in one run |
-| 📊 **Model Comparison** | Compare model performance side by side to pick the best one |
+| 🤖 **Six-Model Training** | Train six machine learning classifiers in one run |
+| 📊 **Model Comparison** | Compare model performance side by side |
 | 🎯 **Prediction** | Classify new traffic records as normal or anomalous |
-| 🖥️ **SOC-Style Dashboard** | Dark theme with circuit-grid backdrop, radar sweep, and pipeline rail |
-| ☁️ **One-Click Deploy** | Render Blueprint deploys backend and frontend together |
+| 🖥️ **SOC-Style Dashboard** | Dark interface with circuit-grid backdrop, radar sweep, and pipeline rail |
+| ☁️ **One-Click Deployment** | Render Blueprint deploys backend and frontend together |
 
 ---
 
@@ -88,7 +90,7 @@ flowchart LR
     D --> E[🎯 Predict Anomalies]
 ```
 
-The dashboard's pipeline rail mirrors these stages so you can follow progress from upload to prediction.
+The dashboard's pipeline rail mirrors these stages so users can follow progress from dataset upload to anomaly prediction.
 
 ---
 
@@ -96,17 +98,17 @@ The dashboard's pipeline rail mirrors these stages so you can follow progress fr
 
 | Layer | Technologies |
 |---|---|
-| **Frontend** | HTML5, CSS3, JavaScript (static site) |
+| **Frontend** | HTML5, CSS3, JavaScript |
 | **Backend** | Python 3.12, Flask, Gunicorn |
-| **Machine Learning** | Python ML stack (scikit-learn style pipeline), six classifiers |
-| **Hosting** | Render (static site + web service) |
+| **Machine Learning** | Python ML stack, scikit-learn-style pipeline, six classifiers |
+| **Hosting** | Render (Static Site + Web Service) |
 
 ---
 
 ## 🗂️ Project Structure
 
-```
-Network-Anomaly-Detection-Using-ML/
+```text
+Anomaly-Detection/
 │
 ├── Backend/            # Flask API and ML pipeline
 │   ├── app.py
@@ -116,8 +118,8 @@ Network-Anomaly-Detection-Using-ML/
 │   ├── index.html
 │   └── dashboard.html
 │
-├── render.yaml         # Render Blueprint (backend + frontend)
-├── start.bat           # Windows helper script for local startup
+├── render.yaml         # Render Blueprint
+├── start.bat           # Windows startup helper
 └── README.md
 ```
 
@@ -133,58 +135,92 @@ Network-Anomaly-Detection-Using-ML/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YAKSHITH684/Network-Anomaly-Detection-Using-ML.git
-cd Network-Anomaly-Detection-Using-ML
+git clone https://github.com/HarshaVardhan0-0/Anomaly-Detection.git
+
+cd Anomaly-Detection
 ```
 
 ### 2. Run the backend
 
 ```bash
 cd Backend
+
 python -m venv venv
+```
 
-# Windows
+**Windows:**
+
+```bash
 venv\Scripts\activate
-# Linux / macOS
-source venv/bin/activate
+```
 
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
+
+Start the Flask application:
+
+```bash
 flask --app app run
 ```
 
-The API starts at `http://127.0.0.1:5000`. A health check is available at `/api/health`.
+The API starts at:
+
+```text
+http://127.0.0.1:5000
+```
+
+A health check is available at `/api/health`.
 
 ### 3. Run the frontend
 
-In a new terminal:
+Open a new terminal:
 
 ```bash
 cd Frontend
+
 python -m http.server 5500
 ```
 
-Open **http://localhost:5500** in your browser, and point the dashboard at your local backend URL if it isn't picked up automatically.
+Open:
 
-> 💡 **Windows shortcut:** `start.bat` in the project root is provided to start the app locally.
+```text
+http://localhost:5500
+```
+
+Point the dashboard to your local backend URL if it isn't configured automatically.
+
+> 💡 **Windows shortcut:** The `start.bat` script in the project root is provided to start the application locally.
 
 ---
 
 ## ☁️ Deployment on Render
 
-**Live URL:** [network-anomaly-detection-using-ml-1.onrender.com](https://network-anomaly-detection-using-ml-1.onrender.com/)
+**Live URL:** [NetSentinel](https://network-anomaly-detection-using-ml-1.onrender.com/)
 
-The repo ships with a `render.yaml` Blueprint that creates **two services** from one repo:
+The repository includes a `render.yaml` Blueprint that creates two services from one repository.
 
-| Service | Type | Root Dir | Notes |
+| Service | Type | Root Directory | Notes |
 |---|---|---|---|
 | `anomaly-detection-backend` | Web Service (Python) | `Backend` | Runs Gunicorn, health check at `/api/health` |
 | `anomaly-detection-frontend` | Static Site | `Frontend` | Backend URL injected at build time |
 
-**Steps**
+### Deployment Steps
 
-1. Push the repo to GitHub.
-2. In Render: **New + → Blueprint** → connect this repo → **Apply**.
-3. Render builds both services and automatically wires the frontend to the backend's live URL, with no manual API URL entry.
+1. Push the repository to GitHub.
+2. Open Render.
+3. Select **New + → Blueprint**.
+4. Connect the `HarshaVardhan0-0/Anomaly-Detection` repository.
+5. Click **Apply**.
+6. Render builds and deploys both services.
 
 Backend start command:
 
@@ -200,19 +236,19 @@ gunicorn app:app --workers 1 --threads 4 --timeout 120 --bind 0.0.0.0:$PORT
 |---|---|---|
 | `PYTHON_VERSION` | Backend | Python runtime version (`3.12.3`) |
 | `SECRET_KEY` | Backend | Flask secret key (auto-generated on Render) |
-| `CORS_ORIGINS` | Backend | Allowed origins (set to `*` by default, restrict it in production) |
-| `BACKEND_HOST` | Frontend | Auto-filled from the backend service; written into `env.js` at build time |
+| `CORS_ORIGINS` | Backend | Allowed origins (set to `*` by default; restrict in production) |
+| `BACKEND_HOST` | Frontend | Backend URL injected during the frontend build |
 
 ---
 
 ## 🔮 Roadmap
 
-- [ ] 📡 Real-time traffic monitoring
-- [ ] 🔔 Alerting for detected anomalies
+- [ ] 📡 Real-time network traffic monitoring
+- [ ] 🔔 Automated alerts for detected anomalies
 - [ ] 💾 Model saving and reuse
-- [ ] 📈 Richer evaluation charts
-- [ ] 🧠 Deep learning models
-- [ ] 🔐 User accounts and history
+- [ ] 📈 Enhanced model evaluation and visualization
+- [ ] 🧠 Deep learning model integration
+- [ ] 🔐 User authentication and prediction history
 
 ---
 
@@ -220,28 +256,48 @@ gunicorn app:app --workers 1 --threads 4 --timeout 120 --bind 0.0.0.0:$PORT
 
 Contributions are welcome!
 
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push to your branch: `git push origin feature/your-feature`
-5. Open a Pull Request
+1. Fork the repository.
+2. Create a feature branch:
+
+   ```bash
+   git checkout -b feature/your-feature
+   ```
+
+3. Commit your changes:
+
+   ```bash
+   git commit -m "Add your feature"
+   ```
+
+4. Push to your branch:
+
+   ```bash
+   git push origin feature/your-feature
+   ```
+
+5. Open a Pull Request.
 
 ---
 
 ## 📄 License
 
-No license has been added yet. Add one (e.g. MIT) if you want others to reuse this project.
+No license has been added yet. Consider adding an appropriate open-source license, such as MIT, if you want others to reuse this project.
 
 ---
 
 ## 👨‍💻 Author
 
-**YAKSHITH684**
-GitHub: [@YAKSHITH684](https://github.com/YAKSHITH684)
+**Harsha Vardhan**
+
+- GitHub: [@HarshaVardhan0-0](https://github.com/HarshaVardhan0-0)
+- Repository: [NetSentinel – Anomaly Detection](https://github.com/HarshaVardhan0-0/Anomaly-Detection)
+- LinkedIn: [Harsha Vardhan](https://www.linkedin.com/in/harshavardhan-namana-321i/)
+
+---
 
 <div align="center">
 
-Built with Flask, scikit-learn, and Render.
+Built with Flask, Python, Machine Learning, and Render.
 
 ⭐ If you find this project useful, consider giving the repository a star!
 
